@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+MobileCare Pro
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="brands.html">Brands</a></li>
+<li><a href="booking.php">Booking</a></li>
+<li><a href="tracking.php">Tracking</a></li>
+<li><a href="products.php">Shop</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login.php">Login</a></li>
+
+</ul>
+
+</nav>
+
+<section class="section">
+
+<h1>Contact Us</h1>
+
+<form action="../backend-php/send-message.php" method="POST">
+
+<input
+type="text"
+name="name"
+placeholder="Full Name"
+required>
+
+<input
+type="email"
+name="email"
+placeholder="Email Address"
+required>
+
+<input
+type="text"
+name="phone"
+placeholder="Phone Number"
+required>
+
+<textarea
+name="message"
+rows="5"
+placeholder="Your Message"
+required>
+</textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+</section>
+
+
+<script>
+const params = new URLSearchParams(window.location.search);
+
+if(params.get("success") === "1")
+{
+    alert("Message Sent Successfully!");
+}
+
+if(params.get("error") === "empty")
+{
+    alert("Please fill all fields.");
+}
+
+if(params.get("error") === "db")
+{
+    alert("Database Error. Please try again.");
+}
+</script>
+<script src="theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Mobile Repair - MobileCare Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   
+<nav class="navbar">
+
+    <div class="logo">
+        MobileCare Pro
+    </div>
+
+   <ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="brands.html">Brands</a></li>
+<li><a href="booking.php">Booking</a></li>
+<li><a href="tracking.php">Tracking</a></li>
+<li><a href="products.php">Shop</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login.php">Login</a></li>
+
+</ul>
+
+</nav>
+
+
+   
+
+    <section class="section">
+
+        <h1>Book Mobile Repair</h1>
+
+        <form id="bookingForm"
+              action="../backend-php/create-booking.php"
+              method="POST">
+
+            <select name="brand" required>
+                <option value="">Select Brand</option>
+                <option value="Apple">Apple</option>
+                <option value="Samsung">Samsung</option>
+                <option value="OnePlus">OnePlus</option>
+                <option value="Xiaomi">Xiaomi</option>
+                <option value="Realme">Realme</option>
+                <option value="Vivo">Vivo</option>
+                <option value="Oppo">Oppo</option>
+            </select>
+
+            <input
+                type="text"
+                name="model"
+                placeholder="Model Name"
+                required
+            >
+
+            <select name="issue" required>
+                <option value="">Select Issue</option>
+                <option value="Screen Broken">Screen Broken</option>
+                <option value="Battery Issue">Battery Issue</option>
+                <option value="Charging Problem">Charging Problem</option>
+                <option value="Camera Problem">Camera Problem</option>
+                <option value="Speaker Issue">Speaker Issue</option>
+                <option value="Water Damage">Water Damage</option>
+            </select>
+
+            <input
+                type="date"
+                name="booking-date"
+                required
+            >
+
+            <input
+                type="time"
+                name="booking_time"
+                required
+            >
+
+            <input
+                type="file"
+                name="repair_image"
+            >
+
+            <button type="submit">
+                Book Repair
+            </button>
+
+        </form>
+
+    </section>
+<script src="theme.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,1 @@
+<?php header('Location: database/frontend/index.html'); exit; ?>
